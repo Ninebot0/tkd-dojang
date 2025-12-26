@@ -21,11 +21,16 @@ export function Navigation() {
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group cursor-pointer">
-            <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-xl group-hover:bg-primary/90 transition-colors">
+          <img 
+              src="ustkd_logo.jpg"
+              alt="US Taekwondo Dojang Logo"
+              className="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-xl"
+              />
+            {/*<div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-xl group-hover:bg-primary/90 transition-colors">
               道
-            </div>
+            </div>*/}
             <span className="font-display text-2xl font-bold tracking-widest text-foreground group-hover:text-primary transition-colors">
-              DOJANG
+              US Taekwondo
             </span>
           </Link>
 
@@ -33,7 +38,7 @@ export function Navigation() {
           <div className="hidden md:flex items-center space-x-8">
             {links.map((link) => (
               <Link 
-                key={link.href} 
+                key={link.href}
                 href={link.href}
                 className={`relative font-medium transition-colors hover:text-primary ${
                   location === link.href ? "text-primary" : "text-muted-foreground"

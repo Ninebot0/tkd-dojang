@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowRight, Star, Shield, Users } from "lucide-react";
+import matrixdojo from "../assets/matrixdojo.jpg"
 
 export default function Home() {
   return (
@@ -11,9 +12,9 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
            {/* Taekwondo scenic landscape */}
            <img 
-            src="https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?q=80&w=2070&auto=format&fit=crop"
+            src="matrixdojo.jpg"
             alt="Martial arts silhouettes" 
-            className="w-full h-full object-cover opacity-20 grayscale"
+            //className="w-full h-full object-cover opacity-20 grayscale"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background"></div>
         </div>
@@ -34,15 +35,16 @@ export default function Home() {
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/book">
-                <button className="px-8 py-4 bg-primary text-primary-foreground font-bold text-lg rounded-full shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all flex items-center justify-center gap-2 group">
-                  Start Your Journey
+              {/*used to be px 8 py 4*/}
+                <button className="px-40 py-6 bg-primary text-primary-foreground font-bold text-lg rounded-sm shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all flex items-center justify-center gap-2 group">
+                  Book Your Free Class
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
               </Link>
               <Link href="/about">
-                <button className="px-8 py-4 border-2 border-foreground/10 hover:border-foreground/30 bg-white/50 backdrop-blur-sm text-foreground font-bold text-lg rounded-full transition-all">
+                {/*<button className="px-8 py-4 border-2 border-foreground/10 hover:border-foreground/30 bg-white/50 backdrop-blur-sm text-foreground font-bold text-lg rounded-full transition-all">
                   Learn More
-                </button>
+                </button>*/}
               </Link>
             </div>
           </motion.div>

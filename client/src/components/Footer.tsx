@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { Facebook, Instagram, Mail, Phone, MapPin } from "lucide-react";
+import ustkd_logo from "../assets/ustkd_logo.jpg"
 
 export function Footer() {
   return (
@@ -10,11 +11,16 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-2">
-              <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-xl">
+              {/*<div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-xl">
                 道
-              </div>
+              </div>*/}
+              <img 
+              src="ustkd_logo.jpg"
+              alt="US Taekwondo Dojang Logo"
+              className="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-primary-foreground font-bold text-xl"
+              />
               <span className="font-display text-2xl font-bold tracking-widest text-background">
-                DOJANG
+                US Taekwondo Utah
               </span>
             </div>
             <p className="text-gray-400 max-w-xs">
